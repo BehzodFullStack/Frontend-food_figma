@@ -15,3 +15,6 @@
 
 
 # Python 
+
+
+# salom dunsyo
